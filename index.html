@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ❤️</title>
+
+<!-- Confetti Library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffd1dc, #ffe6f0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: #333;
+  }
+
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    max-width: 600px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    animation: fadeIn 1.5s ease;
+  }
+
+  h1 {
+    color: #ff4d6d;
+    font-size: 32px;
+  }
+
+  p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-top: 15px;
+  }
+
+  button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: scale(1.1);
+    background: #ff1e4d;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);} 
+    to {opacity: 1; transform: translateY(0);} 
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>I'm really sorry 🥺❤️</h1>
+
+  <p>
+    For my princess "Shahd",<br><br>
+
+    I don’t know how to start, because if I talked for a million hours, it would never be enough for you.<br><br>
+
+    In my eyes, you are my soulmate. I really love you. You are the prettiest girl in my eyes. I really want to continue with you until my last breath, because sometimes you are my breath. I cant live without you and sometimes I feel dead without you.<br><br>
+
+    I really want to tell you that I’m really sorry if I made you feel bad. I really want to fix everything. I will put my full effort to build every single wrong detail we did before and rebuild it again, because you deserve all my energy.<br><br>
+
+    My princess, I really want to do that. Please forgive me, I’m begging for it.<br><br>
+
+    I love you, and I only have two options:<br>
+    1. To live with you till my day comes<br>
+    2. If we don’t live together, I feel like I would die<br><br>
+
+    You are my world, LOML
+  </p>
+
+  <button onclick="celebrate()">Forgive me? ❤️</button>
+</div>
+
+<script>
+  function celebrate() {
+    confetti({
+      particleCount: 150,
+      spread: 70,
+      origin: { y: 0.6 }
+    });
+
+    setTimeout(() => {
+      alert("Thank you for giving me another chance ❤️");
+    }, 500);
+  }
+</script>
+
+</body>
+</html>
